@@ -1,0 +1,51 @@
+# Environment variables (CRITICAL - contains secrets)
+.env
+*.env
+!.env.example
+
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Django
+db.sqlite3
+*.sqlite3
+*.log
+media/
+staticfiles/
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+dist/
+.vercel/
+.turbo/
+
+# Package manager locks (optional - keep pnpm-lock.yaml if you want)
+# pnpm-lock.yaml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python virtual environments
+venv/
+env/
+ENV/
+.venv/
